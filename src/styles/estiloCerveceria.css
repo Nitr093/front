@@ -1,0 +1,258 @@
+body {
+  padding: 0;
+  margin: 0;
+  text-align: center;
+}
+
+header {
+  color: #a12e2e;
+  padding: 16px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  /* Necesario para el pseudoelemento */
+  overflow: hidden;
+  /* Evita que el fondo sobresalga */
+  text-shadow: 0 0 20px #000000;
+}
+
+h1 {
+  font-size: 3rem;
+
+}
+
+.fa-flip {
+  --fa-animation-duration: 3s;
+}
+
+.cardTienda {
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+}
+
+.carritoFlotante:hover {
+  transform: scale(1.02);   
+}
+
+.botonCerveza {
+  display: flex;
+  justify-content: end;
+  align-items: end;
+}
+
+
+
+.seleccionable {
+  border-radius: 25px;
+  font-family: "Rum Raisin", sans-serif;
+  font-size: 1.4rem;
+  letter-spacing: 0.7px;
+}
+
+.seleccionable:hover {
+  background-color: #e0e0e010;
+  border-radius: 25px;
+  color: rgb(255, 255, 255) !important;
+  transform: scale(1.05);
+  font-family: "Rum Raisin", sans-serif;
+  text-transform: uppercase;
+}
+
+
+.slide-in {
+  animation: slideIn 0.5s ease-out forwards;
+}
+
+.slide-in-2s {
+  animation: slideIn2 0.5s ease-out forwards;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideIn2 {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.fade-in {
+  animation: fadeIn 2s ease-in forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* fondo imagen en header con opacidad */
+#headerBenman::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("../../public/images/header/e53c7367-c1c1-438b-8e2b-4864d2f2b8c5.jpg");
+  opacity: 0.06;
+  /* Opacidad del fondo */
+  z-index: -1;
+  /* Asegura que el fondo esté detrás del contenido */
+}
+
+/* fin fondo header */
+
+a {
+  text-decoration: none;
+}
+
+#listaNav {
+  list-style-type: none;
+  text-decoration: none;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+footer {
+  background-color: #ccccccb9;
+  clear: both;
+  color: #333;
+  padding: 5px;
+  margin-top: 20px;
+}
+
+
+/*Aca inicia configuracion estilos para Contacto*/
+
+.padre-novedades {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 3%;
+
+}
+
+.hijo-novedades h4 {
+  font-family: "Rum Raisin", sans-serif;
+  font-weight: bold;
+  font-size: 3rem;
+  color: rgb(168, 255, 255);
+}
+
+.hijo-novedades {
+  display: flex;
+  flex-direction: column;
+  width: 75%;
+  text-shadow: 0 0 80px #eb1212;
+}
+
+
+.hijo-novedades p {
+  color: rgb(255, 255, 255);
+  font-size: 1.5rem;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+}
+
+.formulario p {
+  color: rgb(17, 236, 252);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.divTextarea {
+  color: rgb(17, 236, 252);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.formulario label {
+  font-size: 1.3rem;
+  font-family: "Rum Raisin", sans-serif;
+  text-shadow: 0 0 12px #eb1212;
+}
+
+.formulario p input {
+  background-color: #aaaaaa8c;
+  width: 60%;
+  border-radius: 5px;
+  color: #e0e0e0;
+  box-shadow: 0 0 10px rgba(5, 203, 238, 0.781);
+}
+
+.formulario input::placeholder {
+  color: #6f6f70;
+  font-size: 12px;
+}
+
+.formulario textarea {
+  height: 150px;
+  width: 60%;
+  background-color: #aaaaaa8c;
+  box-shadow: 0 0 10px rgba(5, 203, 238, 0.781);
+}
+
+.formulario textarea::placeholder {
+  color: #6f6f70;
+  font-size: 12px;
+}
+
+/* .formulario input[type="submit"] {
+    box-shadow: 0 0 10px greenyellow;
+    background-color: lightblue;
+    position: relative;
+    left: 4rem;
+    color: black;
+    width: auto;
+} */
+
+/*Aca finaliza configuracion estilos para Contacto*/
+
+
+/* Estilos para íconos de Font Awesome */
+.fa-icon {
+  color: #a12e2e;
+  font-size: 1.2rem;
+}
+
+
+@media (max-width: 960px) {
+  .padre-novedades {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 3%;
+  }
+}
